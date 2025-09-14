@@ -1,0 +1,19 @@
+meta {
+  name: get-client-id-and-role
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:8080/admin/realms/spring-security-rest-api/clients?clientId=product-client
+  body: none
+  auth: inherit
+}
+
+params:query {
+  clientId: product-client
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,31 @@
+meta {
+  name: user-registration
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/admin/realms/spring-security-rest-api/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "username": "alice",
+      "enabled": true,
+      "email": "alice@example.com",
+      "emailVerified": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "123",
+          "temporary": false
+        }
+      ]
+    }
+}
+
+settings {
+  encodeUrl: true
+}

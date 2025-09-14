@@ -1,0 +1,15 @@
+meta {
+  name: get-role-representation
+  type: http
+  seq: 7
+}
+
+get {
+  url: http://localhost:8080/admin/realms/spring-security-rest-api/clients/{{CLIENT_UUID}}/roles/product-customer
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

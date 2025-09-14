@@ -1,0 +1,19 @@
+meta {
+  name: get-user-id
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:8080/admin/realms/spring-security-rest-api/users?username=alice
+  body: none
+  auth: inherit
+}
+
+params:query {
+  username: alice
+}
+
+settings {
+  encodeUrl: true
+}

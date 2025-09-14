@@ -1,0 +1,24 @@
+meta {
+  name: assign-client-role-to-user
+  type: http
+  seq: 8
+}
+
+post {
+  url: http://localhost:8080/admin/realms/spring-security-rest-api/users/{{USER_ID}}/role-mappings/clients/{{CLIENT_UUID}}
+  body: json
+  auth: inherit
+}
+
+body:json {
+  [
+    {
+      "id": "{{ROLE_UUID}}",
+      "name": "product-customer"
+    }
+  ]
+}
+
+settings {
+  encodeUrl: true
+}

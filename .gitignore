@@ -1,0 +1,7 @@
+# ignore uneceessary files for spring-boot
+target/
+*.log
+*.tmp
+*.class
+*.jar
+
